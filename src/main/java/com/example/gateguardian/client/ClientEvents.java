@@ -45,7 +45,7 @@ public class ClientEvents {
             if (guardians.isEmpty()) return;
 
             float roll = BossCameraShake.roll((float) camera.getX(), (float) camera.getY(),
-                    (float) camera.getZ(), event.getPartialTick(), guardians);
+                    (float) camera.getZ(), (float) event.getPartialTick(), guardians);
             event.setRoll(event.getRoll() + roll);
         }
     }
