@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+issueTrackerURL=""
+
+[[mods]]
+modId="gateguardian"
+version="1.0.0"
+displayName="SCP-001 The Gate Guardian"
+authors="Tu"
+description='''
+SCP-001 "Il Guardiano del Cancello": una boss fight a tre fasi con un angelo di luce.
+Fase I: combatte a terra con fendenti e onde di fuoco.
+Fase II: si alza in volo, scatta e fa cadere pilastri di luce.
+Fase III: sei ali, cielo rosso, raggi rotanti e anelli d'urto.
+Evocalo con /summon gateguardian:gate_guardian
+'''
+
+[[dependencies.gateguardian]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.gateguardian]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
